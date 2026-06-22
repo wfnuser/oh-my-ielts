@@ -435,198 +435,110 @@ const academicPhrasesCards: WritingCard[] = [
 // ─────────────────────────────────────────────
 
 const task1IntroCards: WritingCard[] = [
-  { cn: "该图表说明了……", en: "The chart illustrates...", topic: "介绍图表" },
-  { cn: "该图表显示了……的信息", en: "The graph provides information about...", topic: "介绍图表" },
-  { cn: "该表格比较了……", en: "The table compares...", topic: "介绍图表" },
-  { cn: "该图显示了……的变化", en: "The diagram shows changes in...", topic: "介绍图表" },
-  { cn: "该饼图展示了……的分布", en: "The pie chart presents the distribution of...", topic: "介绍图表" },
-  { cn: "该折线图追踪了……的趋势", en: "The line graph tracks the trend in...", topic: "介绍图表" },
-  { cn: "该柱状图对比了……", en: "The bar chart contrasts...", topic: "介绍图表" },
-  { cn: "这两张图共同说明了……", en: "The two graphs together illustrate...", topic: "介绍图表" },
-  { cn: "如图所示，……", en: "As shown in the diagram,...", topic: "介绍图表" },
-  { cn: "以下数据来自……", en: "The following data is taken from...", topic: "介绍图表" },
+  { cn: "该图表说明了……", en: "The chart illustrates...", topic: "图表描述", example: "The chart illustrates the proportion of energy from different sources. 该图表说明了不同来源的能源占比。" },
+  { cn: "该图表显示了……的信息", en: "The graph provides information about...", topic: "图表描述", example: "The graph provides information about population growth in five cities. 该图显示了五座城市人口增长的信息。" },
+  { cn: "该饼图展示了……的分布", en: "The pie chart presents the distribution of...", topic: "图表描述", example: "The pie chart presents the distribution of household spending. 该饼图展示了家庭支出的分布。" },
+  { cn: "如图所示，……", en: "As shown in the diagram,...", topic: "图表描述", example: "As shown in the diagram, water passes through four stages. 如图所示，水经过四个阶段。" },
 ];
 
 const task1OverviewCards: WritingCard[] = [
-  { cn: "总体而言……", en: "Overall, it is clear that...", topic: "总体概述" },
-  { cn: "总体来看，最显著的特征是……", en: "In general, the most notable feature is...", topic: "总体概述" },
-  { cn: "综合来看，……呈上升趋势", en: "On the whole, there is an upward trend in...", topic: "总体概述" },
-  { cn: "总的来说，……表现出较大差异", en: "Generally speaking, there is considerable variation in...", topic: "总体概述" },
-  { cn: "从整体上看，……占据主导地位", en: "Taken as a whole, ... dominates...", topic: "总体概述" },
-  { cn: "总体而言，有两个主要特征值得关注", en: "Overall, there are two main features worth noting.", topic: "总体概述" },
-  { cn: "纵观全图，最突出的趋势是……", en: "Looking at the data as a whole, the most prominent trend is...", topic: "总体概述" },
-  { cn: "综合以上数据，可以得出……", en: "From the data provided, it can be concluded that...", topic: "总体概述" },
+  { cn: "总体而言……", en: "Overall, it is clear that...", topic: "图表描述", example: "Overall, it is clear that car use rose while bus use fell. 总体而言，私家车使用上升而公交下降。" },
+  { cn: "总体来看，最显著的特征是……", en: "In general, the most notable feature is...", topic: "图表描述", example: "In general, the most notable feature is the steady rise in imports. 总体来看，最显著的特征是进口的稳步上升。" },
+  { cn: "总体而言，有两个主要特征值得关注", en: "Overall, there are two main features worth noting.", topic: "图表描述", example: "Overall, there are two main features worth noting. 总体而言，有两个主要特征值得关注。" },
 ];
 
 const task1UpwardCards: WritingCard[] = [
-  { cn: "上升", en: "rise / rose / risen", topic: "上升趋势" },
-  { cn: "增加", en: "increase / increased", topic: "上升趋势" },
-  { cn: "增长", en: "grow / grew / grown", topic: "上升趋势" },
-  { cn: "攀升", en: "climb / climbed", topic: "上升趋势" },
-  { cn: "跃升", en: "surge / surged", topic: "上升趋势" },
-  { cn: "翻倍", en: "double / doubled", topic: "上升趋势" },
-  { cn: "达到峰值", en: "reach a peak", topic: "上升趋势" },
-  { cn: "达到最高点", en: "hit a high of", topic: "上升趋势" },
-  { cn: "出现增长", en: "experience an increase", topic: "上升趋势" },
-  { cn: "呈上升趋势", en: "show an upward trend", topic: "上升趋势" },
-  { cn: "显著上升", en: "increase significantly", topic: "上升趋势" },
-  { cn: "稳步增长", en: "grow steadily", topic: "上升趋势" },
-  { cn: "急剧上涨", en: "rise sharply", topic: "上升趋势" },
-  { cn: "大幅增长", en: "increase dramatically", topic: "上升趋势" },
-  { cn: "持续上升", en: "continue to rise", topic: "上升趋势" },
+  { cn: "上升", en: "rise / rose / risen", topic: "趋势", example: "In the line graph, sales rose from 200 to 500 units. 折线图中，销量从200升至500件。" },
+  { cn: "达到峰值", en: "reach a peak", topic: "趋势", example: "In the line graph, the figure reached a peak of 80% in 1990. 折线图中，该数值在1990年达到80%的峰值。" },
+  { cn: "显著上升", en: "increase significantly", topic: "趋势", example: "The figure increased significantly between 2000 and 2010. 该数值在2000至2010年间显著上升。" },
+  { cn: "稳步增长", en: "grow steadily", topic: "趋势", example: "In the bar chart, exports grew steadily over the decade. 柱状图中，出口在这十年稳步增长。" },
+  { cn: "急剧上涨", en: "rise sharply", topic: "趋势", example: "The number of users rose sharply after 2015. 用户数在2015年后急剧上升。" },
 ];
 
 const task1DownwardCards: WritingCard[] = [
-  { cn: "下降", en: "fall / fell / fallen", topic: "下降趋势" },
-  { cn: "减少", en: "decrease / decreased", topic: "下降趋势" },
-  { cn: "下滑", en: "decline / declined", topic: "下降趋势" },
-  { cn: "骤降", en: "plummet / plummeted", topic: "下降趋势" },
-  { cn: "跌至低点", en: "drop to a low of", topic: "下降趋势" },
-  { cn: "达到最低点", en: "hit a low of", topic: "下降趋势" },
-  { cn: "出现下降", en: "experience a decrease", topic: "下降趋势" },
-  { cn: "呈下降趋势", en: "show a downward trend", topic: "下降趋势" },
-  { cn: "显著下降", en: "decrease significantly", topic: "下降趋势" },
-  { cn: "稳步下降", en: "decline steadily", topic: "下降趋势" },
-  { cn: "急剧下降", en: "fall sharply", topic: "下降趋势" },
-  { cn: "大幅减少", en: "decrease dramatically", topic: "下降趋势" },
-  { cn: "持续下降", en: "continue to fall", topic: "下降趋势" },
-  { cn: "腰斩", en: "halve / be halved", topic: "下降趋势" },
-  { cn: "减半", en: "drop by half", topic: "下降趋势" },
+  { cn: "下降", en: "fall / fell / fallen", topic: "趋势", example: "In the line graph, the figure fell from 60% to 20%. 折线图中，该数值从60%降至20%。" },
+  { cn: "下滑", en: "decline / declined", topic: "趋势", example: "Coal use declined steadily over the period. 煤炭使用在此期间持续下滑。" },
+  { cn: "骤降", en: "plummet / plummeted", topic: "趋势", example: "Prices plummeted after the crisis. 价格在危机后骤降。" },
+  { cn: "达到最低点", en: "hit a low of", topic: "趋势", example: "In the line graph, the figure hit a low of 5% in 2008. 折线图中，该数值在2008年触底至5%。" },
+  { cn: "显著下降", en: "decrease significantly", topic: "趋势", example: "The proportion decreased significantly in the second half. 该比例在后半段显著下降。" },
 ];
 
 const task1StabilityCards: WritingCard[] = [
-  { cn: "保持稳定", en: "remain stable / remain steady", topic: "稳定/平稳" },
-  { cn: "趋于平稳", en: "level off", topic: "稳定/平稳" },
-  { cn: "保持不变", en: "remain unchanged", topic: "稳定/平稳" },
-  { cn: "停滞", en: "stagnate", topic: "稳定/平稳" },
-  { cn: "几乎没有变化", en: "show little change", topic: "稳定/平稳" },
-  { cn: "维持在……的水平", en: "maintain a level of", topic: "稳定/平稳" },
-  { cn: "持续平稳", en: "remain relatively constant", topic: "稳定/平稳" },
-  { cn: "趋于稳定", en: "stabilise at", topic: "稳定/平稳" },
+  { cn: "保持稳定", en: "remain stable / remain steady", topic: "趋势", example: "The figure remained stable at around 40% throughout. 该数值始终稳定在约40%。" },
+  { cn: "趋于平稳", en: "level off", topic: "趋势", example: "After 2010, the trend levelled off. 2010年后，趋势趋于平稳。" },
+  { cn: "保持不变", en: "remain unchanged", topic: "趋势", example: "Rail usage remained unchanged between the two years. 两年间铁路使用保持不变。" },
 ];
 
 const task1RapidCards: WritingCard[] = [
-  { cn: "急剧地", en: "sharply", topic: "变化程度-快速" },
-  { cn: "显著地", en: "significantly", topic: "变化程度-快速" },
-  { cn: "大幅地", en: "dramatically", topic: "变化程度-快速" },
-  { cn: "迅速地", en: "rapidly", topic: "变化程度-快速" },
-  { cn: "突然地", en: "suddenly", topic: "变化程度-快速" },
-  { cn: "猛烈地", en: "steeply", topic: "变化程度-快速" },
-  { cn: "大幅度地", en: "substantially", topic: "变化程度-快速" },
-  { cn: "极大地", en: "considerably", topic: "变化程度-快速" },
+  { cn: "急剧地", en: "sharply", topic: "趋势", example: "The figure rose sharply in 2005. 该数值在2005年急剧上升。" },
+  { cn: "显著地", en: "significantly", topic: "趋势", example: "Output grew significantly over the decade. 产量在这十年显著增长。" },
+  { cn: "大幅地", en: "dramatically", topic: "趋势", example: "Prices fell dramatically after 2008. 价格在2008年后大幅下跌。" },
+  { cn: "迅速地", en: "rapidly", topic: "趋势", example: "The population grew rapidly in this period. 人口在此期间迅速增长。" },
 ];
 
 const task1SlowCards: WritingCard[] = [
-  { cn: "缓慢地", en: "slowly", topic: "变化程度-缓慢" },
-  { cn: "逐渐地", en: "gradually", topic: "变化程度-缓慢" },
-  { cn: "平稳地", en: "steadily", topic: "变化程度-缓慢" },
-  { cn: "轻微地", en: "slightly", topic: "变化程度-缓慢" },
-  { cn: "小幅地", en: "marginally", topic: "变化程度-缓慢" },
-  { cn: "温和地", en: "moderately", topic: "变化程度-缓慢" },
+  { cn: "逐渐地", en: "gradually", topic: "趋势", example: "The figure gradually increased over time. 该数值随时间逐渐上升。" },
+  { cn: "平稳地", en: "steadily", topic: "趋势", example: "Demand rose steadily throughout the period. 需求在整个时期平稳上升。" },
+  { cn: "轻微地", en: "slightly", topic: "趋势", example: "Sales dipped slightly in 2012. 销量在2012年小幅下降。" },
 ];
 
 const task1FluctuationCards: WritingCard[] = [
-  { cn: "波动", en: "fluctuate / fluctuated", topic: "波动" },
-  { cn: "上下波动", en: "fluctuate between ... and ...", topic: "波动" },
-  { cn: "起伏不定", en: "vary considerably", topic: "波动" },
-  { cn: "不规律变化", en: "change irregularly", topic: "波动" },
-  { cn: "呈现波动性趋势", en: "show a volatile trend", topic: "波动" },
+  { cn: "波动", en: "fluctuate / fluctuated", topic: "趋势", example: "In the line graph, prices fluctuated throughout the year. 折线图中，价格全年波动。" },
+  { cn: "上下波动", en: "fluctuate between ... and ...", topic: "趋势", example: "The figure fluctuated between 20% and 30%. 该数值在20%到30%之间波动。" },
 ];
 
 const task1ComparisonCards: WritingCard[] = [
-  { cn: "……是……的两倍", en: "... is twice as high as ...", topic: "比较" },
-  { cn: "……比……高出……", en: "... is higher than ... by ...", topic: "比较" },
-  { cn: "与……相比", en: "compared with / compared to", topic: "比较" },
-  { cn: "……排名第一", en: "... ranked first / ... topped the list", topic: "比较" },
-  { cn: "……排名最末", en: "... was the lowest / ... ranked last", topic: "比较" },
-  { cn: "两者相差不大", en: "the difference between the two is marginal", topic: "比较" },
-  { cn: "……远高于……", en: "... was far higher than ...", topic: "比较" },
-  { cn: "紧随其后的是……", en: "followed closely by ...", topic: "比较" },
-  { cn: "……的差距拉大", en: "the gap between ... widened", topic: "比较" },
-  { cn: "……的差距缩小", en: "the gap between ... narrowed", topic: "比较" },
+  { cn: "……是……的两倍", en: "... is twice as high as ...", topic: "比较", example: "The figure for London is twice as high as that for Leeds. 伦敦的数值是利兹的两倍。" },
+  { cn: "与……相比", en: "compared with / compared to", topic: "比较", example: "Compared with 2000, sales doubled by 2010. 与2000年相比，到2010年销量翻倍。" },
+  { cn: "……远高于……", en: "... was far higher than ...", topic: "比较", example: "Spending on housing was far higher than on leisure. 住房支出远高于休闲支出。" },
+  { cn: "紧随其后的是……", en: "followed closely by ...", topic: "比较", example: "China ranked first, followed closely by India. 中国排名第一，印度紧随其后。" },
+  { cn: "……的差距拉大", en: "the gap between ... widened", topic: "比较", example: "The gap between rich and poor regions widened over time. 贫富地区间的差距随时间拉大。" },
 ];
 
 const task1ApproximationCards: WritingCard[] = [
-  { cn: "大约", en: "approximately / around / about", topic: "近似" },
-  { cn: "将近", en: "nearly / almost", topic: "近似" },
-  { cn: "超过", en: "over / more than", topic: "近似" },
-  { cn: "不足", en: "under / less than / fewer than", topic: "近似" },
-  { cn: "接近", en: "close to / just under", topic: "近似" },
-  { cn: "略多于", en: "just over", topic: "近似" },
-  { cn: "恰好", en: "exactly", topic: "近似" },
-  { cn: "大致上", en: "roughly", topic: "近似" },
+  { cn: "大约", en: "approximately / around / about", topic: "数值", example: "Approximately 30% of people cycled to work. 大约30%的人骑车上班。" },
+  { cn: "将近", en: "nearly / almost", topic: "数值", example: "Nearly half of the students chose science. 将近一半学生选择了理科。" },
+  { cn: "略多于", en: "just over", topic: "数值", example: "Just over a quarter of households owned a car. 略多于四分之一的家庭拥有汽车。" },
 ];
 
 const task1ProportionCards: WritingCard[] = [
-  { cn: "……占……的……%", en: "... accounts for ...% of ...", topic: "比例" },
-  { cn: "……的比例为……", en: "the proportion of ... stands at ...", topic: "比例" },
-  { cn: "……在总量中占……", en: "... makes up ... of the total", topic: "比例" },
-  { cn: "接近一半", en: "close to half / nearly half", topic: "比例" },
-  { cn: "大约四分之一", en: "approximately a quarter", topic: "比例" },
-  { cn: "将近三分之一", en: "nearly one third", topic: "比例" },
-  { cn: "超过一半", en: "over half / more than half", topic: "比例" },
-  { cn: "绝大多数", en: "the vast majority of", topic: "比例" },
-  { cn: "仅有少数", en: "only a small proportion of", topic: "比例" },
-  { cn: "几乎所有", en: "almost all of", topic: "比例" },
-  { cn: "……占主导地位", en: "... dominates the share", topic: "比例" },
-  { cn: "……所占份额最小", en: "... has the smallest share", topic: "比例" },
+  { cn: "……占……的……%", en: "... accounts for ...% of ...", topic: "比例", example: "Housing accounts for 40% of total spending. 住房占总支出的40%。" },
+  { cn: "……的比例为……", en: "the proportion of ... stands at ...", topic: "比例", example: "In 2010, the proportion of renewables stands at 15%. 2010年可再生能源的比例为15%。" },
+  { cn: "绝大多数", en: "the vast majority of", topic: "比例", example: "The vast majority of respondents preferred online shopping. 绝大多数受访者更喜欢网购。" },
+  { cn: "仅有少数", en: "only a small proportion of", topic: "比例", example: "Only a small proportion of energy came from solar. 仅有少数能源来自太阳能。" },
+  { cn: "……占主导地位", en: "... dominates the share", topic: "比例", example: "Coal dominates the share of energy production. 煤炭在能源生产中占主导地位。" },
 ];
 
 const task1TimeCards: WritingCard[] = [
-  { cn: "在……期间", en: "during the period from ... to ...", topic: "时间表达" },
-  { cn: "在……年到……年之间", en: "between ... and ...", topic: "时间表达" },
-  { cn: "从……开始", en: "starting from ...", topic: "时间表达" },
-  { cn: "到……为止", en: "by the year ... / up to ...", topic: "时间表达" },
-  { cn: "在此期间", en: "over this period / during this time", topic: "时间表达" },
-  { cn: "在接下来的……年中", en: "in the following ... years", topic: "时间表达" },
-  { cn: "随后", en: "subsequently / thereafter", topic: "时间表达" },
-  { cn: "最终", en: "eventually / ultimately", topic: "时间表达" },
+  { cn: "在……期间", en: "during the period from ... to ...", topic: "时间", example: "During the period from 1990 to 2000, the figure tripled. 在1990到2000年间，该数值翻了三倍。" },
+  { cn: "在……年到……年之间", en: "between ... and ...", topic: "时间", example: "Between 2005 and 2015, exports doubled. 在2005到2015年间，出口翻倍。" },
+  { cn: "到……为止", en: "by the year ... / up to ...", topic: "时间", example: "By the year 2020, the figure had reached 90%. 到2020年，该数值已达90%。" },
+  { cn: "在此期间", en: "over this period / during this time", topic: "时间", example: "Over this period, the trend remained upward. 在此期间，趋势保持上升。" },
 ];
 
 const task1ProcessCards: WritingCard[] = [
-  { cn: "流程从……开始", en: "The process begins with...", topic: "流程图" },
-  { cn: "第一步是……", en: "The first stage involves...", topic: "流程图" },
-  { cn: "随后，……", en: "This is followed by...", topic: "流程图" },
-  { cn: "接下来……", en: "Next,...", topic: "流程图" },
-  { cn: "在此阶段……", en: "At this stage,...", topic: "流程图" },
-  { cn: "最后，流程以……结束", en: "Finally, the process ends with...", topic: "流程图" },
-  { cn: "……被送入……", en: "... is fed into ...", topic: "流程图" },
-  { cn: "……经过……处理", en: "... is processed by ...", topic: "流程图" },
-  { cn: "……被转化为……", en: "... is converted into ...", topic: "流程图" },
-  { cn: "整个流程共分……步", en: "The entire process consists of ... stages.", topic: "流程图" },
-  { cn: "……经过过滤", en: "... is filtered", topic: "流程图" },
-  { cn: "……被储存在……中", en: "... is stored in ...", topic: "流程图" },
+  { cn: "流程从……开始", en: "The process begins with...", topic: "流程", example: "The process begins with the collection of raw materials. 流程从原材料的收集开始。" },
+  { cn: "随后，……", en: "This is followed by...", topic: "流程", example: "The beans are dried. This is followed by roasting. 豆子被晾干，随后是烘焙。" },
+  { cn: "最后，流程以……结束", en: "Finally, the process ends with...", topic: "流程", example: "Finally, the process ends with packaging and distribution. 最后，流程以包装和配送结束。" },
+  { cn: "……被转化为……", en: "... is converted into ...", topic: "流程", example: "The sugar is converted into alcohol during fermentation. 糖在发酵中转化为酒精。" },
+  { cn: "整个流程共分……步", en: "The entire process consists of ... stages.", topic: "流程", example: "The entire process consists of six main stages. 整个流程共分六个主要步骤。" },
 ];
 
 const task1MapCards: WritingCard[] = [
-  { cn: "在地图的北部", en: "to the north of the map", topic: "地图" },
-  { cn: "位于……的中央", en: "located in the centre of...", topic: "地图" },
-  { cn: "紧邻……", en: "adjacent to...", topic: "地图" },
-  { cn: "沿……延伸", en: "running along...", topic: "地图" },
-  { cn: "被拆除", en: "has been demolished", topic: "地图" },
-  { cn: "被建造", en: "has been constructed / has been built", topic: "地图" },
-  { cn: "被改建为……", en: "has been converted into...", topic: "地图" },
-  { cn: "扩大了", en: "has been extended / has been expanded", topic: "地图" },
-  { cn: "保持不变", en: "remains unchanged", topic: "地图" },
-  { cn: "……已被重新定位到……", en: "... has been relocated to ...", topic: "地图" },
-  { cn: "……的东侧", en: "on the eastern side of...", topic: "地图" },
-  { cn: "在……的对面", en: "opposite to...", topic: "地图" },
-  { cn: "沿道路分布", en: "situated along the road", topic: "地图" },
-  { cn: "两点之间增设了道路", en: "a new road has been built between ... and ...", topic: "地图" },
-  { cn: "在……处新增了……", en: "a new ... has been added at ...", topic: "地图" },
+  { cn: "位于……的中央", en: "located in the centre of...", topic: "地图", example: "A new park is located in the centre of the town. 一座新公园位于镇中心。" },
+  { cn: "紧邻……", en: "adjacent to...", topic: "地图", example: "The car park is adjacent to the station. 停车场紧邻车站。" },
+  { cn: "被拆除", en: "has been demolished", topic: "地图", example: "The old factory has been demolished. 旧工厂已被拆除。" },
+  { cn: "被建造", en: "has been constructed / has been built", topic: "地图", example: "A new shopping centre has been built in the north. 北部建起了一座新购物中心。" },
+  { cn: "被改建为……", en: "has been converted into...", topic: "地图", example: "The farmland has been converted into housing. 农田已被改建为住宅。" },
+  { cn: "两点之间增设了道路", en: "a new road has been built between ... and ...", topic: "地图", example: "A new road has been built between the village and the town. 村庄与城镇之间增设了一条道路。" },
 ];
 
 const task1ChartCards: WritingCard[] = [
-  { cn: "最突出的特征是……", en: "The most striking feature is...", topic: "图表描述" },
-  { cn: "值得注意的是……", en: "It is worth noting that...", topic: "图表描述" },
-  { cn: "同期，……", en: "Meanwhile,...", topic: "图表描述" },
-  { cn: "相比之下，……", en: "By contrast,...", topic: "图表描述" },
-  { cn: "数字在……之后反弹", en: "The figure rebounded after...", topic: "图表描述" },
-  { cn: "从……到……增长了……个百分点", en: "increased by ... percentage points from ... to ...", topic: "图表描述" },
-  { cn: "增长了一倍多", en: "more than doubled", topic: "图表描述" },
-  { cn: "该数值在……年达到顶峰", en: "the figure peaked in...", topic: "图表描述" },
-  { cn: "该数值在……年触底", en: "the figure bottomed out in...", topic: "图表描述" },
-  { cn: "呈现出类似的模式", en: "follow a similar pattern", topic: "图表描述" },
+  { cn: "最突出的特征是……", en: "The most striking feature is...", topic: "图表描述", example: "In the bar chart, the most striking feature is the sharp rise in online sales. 柱状图中，最突出的特征是线上销售的急剧上升。" },
+  { cn: "值得注意的是……", en: "It is worth noting that...", topic: "图表描述", example: "It is worth noting that, in the line graph, coal consumption fell steadily. 值得注意的是，折线图中煤炭消耗持续下降。" },
+  { cn: "相比之下，……", en: "By contrast,...", topic: "图表描述", example: "Tokyo's prices fell. By contrast, the bar chart shows London's prices soared. 相比之下，柱状图显示伦敦房价飙升。" },
+  { cn: "从……到……增长了……个百分点", en: "increased by ... percentage points from ... to ...", topic: "图表描述", example: "In the pie chart, the share of renewables increased by 12 percentage points from 8% to 20%. 饼图中，可再生能源占比从8%到20%增长了12个百分点。" },
+  { cn: "增长了一倍多", en: "more than doubled", topic: "图表描述", example: "In the bar chart, car ownership more than doubled over the period. 柱状图中，私家车保有量在此期间增长了一倍多。" },
 ];
 
 // ─────────────────────────────────────────────
@@ -1158,18 +1070,6 @@ const sentencePatternCards: WritingCard[] = [
     topic: "宾语从句",
     example: "⚠️ think/believe/argue/claim + that 从句。that 写作中建议保留。improves 三单 -s（主语 remote work 不可数）。",
   },
-  {
-    cn: "我不认同年轻人该盲目跟风",
-    en: "I {{do not}} agree [[that young people {{should}} follow trends blindly]].",
-    topic: "宾语从句",
-    example: "⚠️ agree/suggest/indicate + that。do not agree（第一人称用 do，❌ does not）。should + 动词原形。",
-  },
-  {
-    cn: "研究表明锻炼对心理健康有积极影响",
-    en: "Research {{indicates}} [[that exercise {{has}} a positive impact on mental health]].",
-    topic: "宾语从句",
-    example: "⚠️ Research 不可数名词，谓语用三单 indicates。exercise 不可数，用 has。❌ Research indicate / exercise have。",
-  },
 
   // 主语从句
   {
@@ -1179,105 +1079,45 @@ const sentencePatternCards: WritingCard[] = [
     example: "⚠️ What 从句整体做主语 → 谓语必须用三单 affects！❌ What... affect（误用复数）。这是最高频的主谓一致错误。",
   },
   {
-    cn: "教育对社会至关重要，这是共识",
-    en: "[[That education {{is}} vital to society]] {{is}} widely accepted.",
-    topic: "主语从句·That",
-    example: "⚠️ That 从句整体做主语 → 谓语用三单 is。从句内 education 不可数，也用 is。",
-  },
-  {
     cn: "显而易见的是，气候变化正在加速",
     en: "It {{is}} evident [[that climate change {{is accelerating}}]].",
     topic: "主语从句·It...that",
     example: "⚠️ It is clear/obvious/evident/undeniable + that... 是最安全的主语从句写法。is accelerating 现在进行时。",
   },
 
-  // 表语从句
-  {
-    cn: "最大的优势是这项政策能节省大量开支",
-    en: "The biggest advantage {{is}} [[that this policy {{saves}} a lot of money]].",
-    topic: "表语从句",
-    example: "⚠️ The advantage/problem/fact is that...。policy 三单用 saves。",
-  },
-  {
-    cn: "我的看法是人人都应承担责任",
-    en: "My opinion {{is}} [[that everyone {{should}} take responsibility]].",
-    topic: "表语从句",
-    example: "⚠️ The reason is that...，不能用 because。❌ The reason is because...（冗余错误）。should + 动词原形 take。",
-  },
-
   // ===== 二、定语从句 =====
-
-  // 限制性
-  {
-    cn: "加班的员工常常倍感压力",
-    en: "Workers [[who {{work}} overtime]] often {{suffer}} from stress.",
-    topic: "定语从句·限制性who",
-    example: "⚠️ 修饰人用 who/that。❌ Workers which work overtime...（which 不修饰人）。主语复数 Workers → suffer 不加 -s。",
-  },
   {
     cn: "价格低廉的产品更吸引消费者",
     en: "Products [[which {{are}} cheap]] {{attract}} more buyers.",
-    topic: "定语从句·限制性which",
-    example: "⚠️ 修饰物用 which/that 均可。限制性从句不加逗号。Products 复数 → are/attract 不加 -s。",
+    topic: "定语从句·限制性",
+    example: "⚠️ 修饰物用 which/that，修饰人用 who。限制性从句不加逗号。Products 复数 → are/attract 不加 -s。",
   },
-
-  // 非限制性
   {
     cn: "网购十分便捷，如今已经普及",
     en: "Online shopping, [[which {{is}} very convenient]], {{has}} become popular.",
     topic: "定语从句·非限制性",
     example: "⚠️ 非限制性（两个逗号夹住）= 补充信息。只能用 which，❌ 不能用 that。shopping 不可数 → is/has。",
   },
-  {
-    cn: "老师引导学生，扮演着重要角色",
-    en: "Teachers, [[who {{guide}} students]], {{play}} an important role.",
-    topic: "定语从句·非限制性",
-    example: "⚠️ 非限制性定语从句删掉后主句仍完整。修饰人用 who。Teachers 复数 → guide/play 不加 -s。",
-  },
 
   // ===== 三、状语从句 =====
-
-  // 原因
   {
     cn: "人们选择公共交通，因为它更加环保",
     en: "People {{choose}} public transport [[because it {{is}} environmentally friendly]].",
     topic: "状语从句·原因",
     example: "⚠️ because + 从句 / because of + 名词短语。❌ because of it is...（of 后不接句子）。People 复数 → choose；it 三单 → is。",
   },
-
-  // 让步
   {
     cn: "尽管数码工具很实用，也会带来一些问题",
     en: "[[Although digital tools {{are}} useful]], they also {{cause}} problems.",
     topic: "状语从句·让步",
     example: "⚠️ although 和 but 不能连用！❌ Although..., but...（中式英语）。tools 复数 → are/cause 不加 -s。",
   },
-
-  // 条件
   {
     cn: "如果政府加大投入，公共服务会变得更好",
     en: "[[If governments {{invest}} more]], public services {{will become}} better.",
     topic: "状语从句·条件",
     example: "⚠️ if 从句用一般现在时 invest（❌ will invest），主句用 will + 动词原形 become。",
   },
-
-  // 时间
-  {
-    cn: "当一组数据快速上涨时，另一组数据出现下滑",
-    en: "[[While the number {{rose}} rapidly]], another figure {{dropped}}.",
-    topic: "状语从句·时间",
-    example: "⚠️ Task 1 描述图表用过去时 rose/dropped（❌ rised，rise 的过去式是 rose）。while 句首 = 当…时。",
-  },
-
-  // 结果
-  {
-    cn: "问题十分严峻，我们必须立刻解决",
-    en: "The problem {{is}} [[so serious that we {{must}} solve it immediately]].",
-    topic: "状语从句·结果",
-    example: "⚠️ so + adj + that... / such + a + n + that...。❌ so a serious problem that...（语序错误）。must + 动词原形 solve。",
-  },
-
-  // 目的
   {
     cn: "制定规则是为了让人们安居乐业",
     en: "Rules {{are}} set [[so that people {{can}} live in peace]].",
@@ -1285,8 +1125,7 @@ const sentencePatternCards: WritingCard[] = [
     example: "⚠️ so that（目的）vs so...that（结果），别混淆。Rules 复数 → are（被动语态）。can + 动词原形 live。",
   },
 
-  // ===== 四、并列多从句组合（6.5分主力） =====
-
+  // ===== 四、并列双从句组合（6.5分主力，最稳） =====
   {
     cn: "很多家长认为课外班有助于进步，尽管会占用课余时间",
     en: "Many parents {{believe}} [[that after-school classes {{help}} kids progress]], [[although they {{take}} up children's free time]].",
@@ -1298,69 +1137,6 @@ const sentencePatternCards: WritingCard[] = [
     en: "Apps [[which {{provide}} online courses]] {{are}} popular [[because they {{are}} easy to use]].",
     topic: "组合·定语+原因",
     example: "⚠️ Apps 复数 → provide/are 不加 -s。定语从句修饰主语 + 原因从句解释为什么。",
-  },
-  {
-    cn: "如果人人遵守，保护野生动物的法律就能有效落地",
-    en: "Laws [[which {{protect}} wildlife]] {{will}} work well [[if all people {{follow}} them]].",
-    topic: "组合·定语+条件",
-    example: "⚠️ if 从句用一般现在时 follow（❌ will follow）。Laws 复数 → protect 不加 -s。",
-  },
-  {
-    cn: "主要好处是它能节约成本，尽管品质并非十全十美",
-    en: "The main benefit {{is}} [[that it {{cuts}} costs]], [[although its quality {{is}} not perfect]].",
-    topic: "组合·表语+让步",
-    example: "⚠️ benefit 单数 → is；it 三单 → cuts（-s）。表语从句 + 让步从句，适合优缺点题。",
-  },
-  {
-    cn: "学生需要掌握知识，以便在毕业后找到好工作",
-    en: "Students [[who {{study}} hard]] {{need}} to acquire knowledge [[so that they {{can}} find good jobs after graduation]].",
-    topic: "组合·定语+目的",
-    example: "⚠️ Students 复数 → study/need 不加 -s。can + 动词原形 find。",
-  },
-  {
-    cn: "越来越受欢迎的电动汽车减少了污染，因为它们不烧汽油",
-    en: "Electric cars, [[which {{are}} increasingly popular]], {{reduce}} pollution [[because they {{do}} not burn petrol]].",
-    topic: "组合·非限定语+原因",
-    example: "⚠️ cars 复数 → are/reduce/do 不加三单 -s。非限制性定语从句用逗号 + which。",
-  },
-
-  // ===== 五、两层嵌套（点缀用，全篇 1~2 句） =====
-
-  {
-    cn: "尽管我们都知道运动有益健康，很多人依旧不愿锻炼",
-    en: "[[Although we {{know}} [[that exercise {{keeps}} people healthy]]]], many people still {{refuse}} to work out.",
-    topic: "嵌套·让步套宾语",
-    example: "⚠️ exercise 不可数 → keeps（三单 -s）。people 复数 → refuse 不加 -s。两层嵌套就够，❌ 不要叠第三层。",
-  },
-  {
-    cn: "我认为政府推出的这些举措是有效的",
-    en: "I {{think}} [[that the measures [[which the government {{introduced}}]] {{are}} effective]].",
-    topic: "嵌套·宾语套定语",
-    example: "⚠️ measures 复数 → are。introduced 过去时（已推出的举措）。I 第一人称 → think 不加 -s。",
-  },
-  {
-    cn: "当人们意识到浪费的危害时，就会改变习惯",
-    en: "[[When people {{realize}} [[that waste {{is}} harmful]]]], they {{will}} change their habits.",
-    topic: "嵌套·时间套宾语",
-    example: "⚠️ waste 不可数 → is。when 从句用一般现在时 realize，主句用 will + 动词原形 change。",
-  },
-  {
-    cn: "人们不喜欢高价商品，因为负担不起",
-    en: "People {{dislike}} products [[which {{are}} expensive]] [[because they {{cannot}} afford them]].",
-    topic: "嵌套·原因套定语",
-    example: "⚠️ People 复数 → dislike/cannot 不加 -s。products 复数 → are。cannot + 动词原形 afford。",
-  },
-  {
-    cn: "虽然有研究表明社交媒体有害，但年轻人仍然大量使用",
-    en: "[[Although studies {{suggest}} [[that social media {{is}} harmful]]]], young people still {{use}} it extensively.",
-    topic: "嵌套·让步套宾语",
-    example: "⚠️ social media 不可数 → is（❌ are）。studies 复数 → suggest 不加 -s。",
-  },
-  {
-    cn: "如果人们理解教育能改变命运，他们就会更重视学习",
-    en: "[[If people {{understand}} [[that education {{can}} change their destiny]]]], they {{will}} value learning more.",
-    topic: "嵌套·条件套宾语",
-    example: "⚠️ if 从句用一般现在时 understand（❌ will understand）。can + 动词原形 change。主句 will + value。",
   },
 ];
 

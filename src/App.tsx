@@ -1,5 +1,7 @@
 import { useState, useEffect, useCallback, useRef } from 'react';
 import { words } from './data/words';
+import type { Word } from './data/words';
+import { listeningWords } from './data/listening';
 import { writingDecks } from './data/writing';
 import { speakingDecks } from './data/speaking';
 import { task1Decks } from './data/task1';
@@ -128,10 +130,36 @@ interface DeckDef {
   count: number;
 }
 
-const allCardDecks = [...writingDecks, ...task1Decks, ...speakingDecks];
+// Merge 小作文 vocab (Task 1 图表表达) + 小作文 templates into one deck, deduped by en.
+// Reuse the vocab deck's id so its review progress is preserved (its cards stay first).
+const _t1vocab = writingDecks.find(d => d.id === 'task1-expressions');
+const _t1seen = new Set((_t1vocab?.cards || []).map(c => c.en.trim().toLowerCase()));
+const xiaozuowenDeck = {
+  id: 'task1-expressions',
+  name: '小作文',
+  icon: '📈',
+  cards: [
+    ...(_t1vocab?.cards || []),
+    ...task1Decks[0].cards.filter(c => !_t1seen.has(c.en.trim().toLowerCase())),
+  ],
+};
+const allCardDecks = [
+  ...writingDecks.map(d => (d.id === 'task1-expressions' ? xiaozuowenDeck : d)),
+  ...speakingDecks,
+];
+
+// vocab-mode decks each have their own Word[] array (separate review state per deck).
+const vocabDecks: Record<string, Word[]> = {
+  vocab: words,
+  'listening-350': listeningWords,
+};
+function getVocabWords(deckId: string): Word[] {
+  return vocabDecks[deckId] || words;
+}
 
 const DECK_LIST: DeckDef[] = [
   { id: 'vocab', name: 'IELTS 词汇', icon: '📖', mode: 'vocab', count: words.length },
+  { id: 'listening-350', name: '听力常见词', icon: '🎧', mode: 'vocab', count: listeningWords.length },
   ...allCardDecks.map(d => ({ id: d.id, name: d.name, icon: d.icon, mode: 'writing' as DeckMode, count: d.cards.length })),
 ];
 
@@ -167,7 +195,7 @@ export default function App() {
   const deckDef = DECK_LIST.find(d => d.id === deckId) || DECK_LIST[0];
   const isWriting = deckDef.mode === 'writing';
   const writingCards = isWriting ? getWritingCards(deckId) : [];
-  const totalItems = isWriting ? writingCards.length : words.length;
+  const totalItems = isWriting ? writingCards.length : getVocabWords(deckId).length;
 
   const [state, setState] = useState<AppState>(() => loadState(deckId));
   const [queue, setQueue] = useState<number[]>(() => {
@@ -212,7 +240,7 @@ export default function App() {
 
     const newDef = DECK_LIST.find(d => d.id === newDeckId) || DECK_LIST[0];
     const newIsWriting = newDef.mode === 'writing';
-    const newTotal = newIsWriting ? getWritingCards(newDeckId).length : words.length;
+    const newTotal = newIsWriting ? getWritingCards(newDeckId).length : getVocabWords(newDeckId).length;
     const newState = loadState(newDeckId);
     setState(newState);
 
@@ -234,7 +262,7 @@ export default function App() {
   }, [deckId]);
 
   const currentWordIndex = queue[queuePos];
-  const currentVocab = !isWriting && currentWordIndex != null ? words[currentWordIndex] : null;
+  const currentVocab = !isWriting && currentWordIndex != null ? getVocabWords(deckId)[currentWordIndex] : null;
   const currentWriting = isWriting && currentWordIndex != null ? writingCards[currentWordIndex] : null;
   const hasCurrentItem = currentVocab != null || currentWriting != null;
   const stats = getStats(state, totalItems);
