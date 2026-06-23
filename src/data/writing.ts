@@ -761,68 +761,46 @@ const opinionCards: WritingCard[] = [
   },
 ];
 
-// 承上启下的万能句子成分（不是连接词，但同样用于衔接论点、丰富表达）
-const transitionPhraseCards: WritingCard[] = [
-  {
-    cn: "承上启下：在……中起关键作用",
-    en: "plays a crucial role in",
-    topic: "承上启下",
-    example: "Education plays a crucial role in shaping a nation's future. 教育在塑造一个国家的未来中起着关键作用。",
-  },
-  {
-    cn: "承上启下：对……有深远影响",
-    en: "have a profound impact on",
-    topic: "承上启下",
-    example: "Technology has had a profound impact on the way we communicate. 科技对我们的沟通方式产生了深远影响。",
-  },
-  {
-    cn: "承上启下：不可否认……",
-    en: "There is no denying that",
-    topic: "承上启下",
-    example: "There is no denying that air pollution has worsened in recent years. 不可否认，近年来空气污染日益严重。",
-  },
-  {
-    cn: "承上启下：这可归因于……",
-    en: "This can be attributed to",
-    topic: "承上启下",
-    example: "The sharp decline can be attributed to rising production costs. 这一急剧下降可归因于生产成本上升。",
-  },
-  {
-    cn: "承上启下：把……纳入考虑",
-    en: "take ... into account",
-    topic: "承上启下",
-    example: "Policymakers must take environmental costs into account. 决策者必须把环境成本纳入考虑。",
-  },
-  {
-    cn: "承上启下：谈到……/在……方面",
-    en: "When it comes to ...,",
-    topic: "承上启下",
-    example: "When it comes to health, prevention is better than cure. 谈到健康，预防胜于治疗。",
-  },
-  {
-    cn: "承上启下：由此得出……的结论（≠ jump to，那是草率下结论）",
-    en: "draw the conclusion that",
-    topic: "承上启下",
-    example: "From these figures, we can draw the conclusion that demand is rising. 从这些数据，我们可以得出需求正在上升的结论。",
-  },
-  {
-    cn: "承上启下：引发/导致……",
-    en: "give rise to",
-    topic: "承上启下",
-    example: "Rapid urbanisation has given rise to severe housing shortages. 快速城市化引发了严重的住房短缺。",
-  },
-  {
-    cn: "承上启下：不言而喻……",
-    en: "It goes without saying that",
-    topic: "承上启下",
-    example: "It goes without saying that health is more valuable than wealth. 不言而喻，健康比财富更宝贵。",
-  },
-  {
-    cn: "承上启下：值得一提的是……",
-    en: "It is worth mentioning that",
-    topic: "承上启下",
-    example: "It is worth mentioning that the data covers only urban areas. 值得一提的是，该数据仅涵盖城市地区。",
-  },
+// 加分万能表达 —— 拆成「短语」与「短句」两类，按需取用（精简版，够用即可）
+// 加分短语（动/名词短语，嵌进句子用）
+const addPhraseCards: WritingCard[] = [
+  { cn: "在……中起关键作用", en: "play a crucial role in", topic: "加分短语",
+    example: "Education plays a crucial role in shaping a nation's future. 教育在塑造国家未来中起关键作用。" },
+  { cn: "对……有深远影响", en: "have a profound impact on", topic: "加分短语",
+    example: "Technology has had a profound impact on communication. 科技对沟通产生了深远影响。" },
+  { cn: "引发 / 导致……", en: "give rise to", topic: "加分短语",
+    example: "Urbanisation has given rise to severe housing shortages. 城市化引发了严重的住房短缺。" },
+  { cn: "从……中获益", en: "reap the benefits of", topic: "加分短语",
+    example: "Students who study abroad reap the benefits of cultural exposure. 留学生从文化熏陶中获益。" },
+  { cn: "履行职责", en: "fulfil a duty", topic: "加分短语",
+    example: "Every citizen should fulfil their civic duties. 每个公民都应履行公民职责。" },
+  { cn: "影响……的关键因素", en: "the key factors influencing ...", topic: "加分短语",
+    example: "Cost is one of the key factors influencing consumer choice. 成本是影响消费者选择的关键因素之一。" },
+  { cn: "对……持续的承诺", en: "a sustained commitment to ...", topic: "加分短语",
+    example: "Solving climate change requires a sustained commitment to clean energy. 解决气候变化需要对清洁能源的持续承诺。" },
+  { cn: "展开全面调查", en: "launch a full-scale investigation", topic: "加分短语",
+    example: "Authorities should launch a full-scale investigation into the problem. 当局应对该问题展开全面调查。" },
+  { cn: "把……纳入考虑", en: "take ... into account", topic: "加分短语",
+    example: "Policymakers must take environmental costs into account. 决策者必须把环境成本纳入考虑。" },
+];
+// 加分短句（句首/句型框架，直接起句用）
+const addSentenceCards: WritingCard[] = [
+  { cn: "证据表明……", en: "Evidence suggests that ...", topic: "加分短句",
+    example: "Evidence suggests that regular exercise improves mental health. 证据表明规律运动能改善心理健康。" },
+  { cn: "不可否认……（= It is undeniable that）", en: "There is no denying that ...", topic: "加分短句",
+    example: "There is no denying that technology has transformed education. 不可否认，科技改变了教育。" },
+  { cn: "值得注意的是……", en: "It is noteworthy that ...", topic: "加分短句",
+    example: "It is noteworthy that the trend has accelerated recently. 值得注意的是，这一趋势近来加速了。" },
+  { cn: "有充分理由认为……", en: "There are strong grounds for believing that ...", topic: "加分短句",
+    example: "There are strong grounds for believing that stricter laws will cut crime. 有充分理由认为更严的法律能减少犯罪。" },
+  { cn: "不言而喻……", en: "It goes without saying that ...", topic: "加分短句",
+    example: "It goes without saying that health matters more than wealth. 不言而喻，健康比财富更重要。" },
+  { cn: "这可归因于……", en: "This can be attributed to ...", topic: "加分短句",
+    example: "The decline can be attributed to rising production costs. 这一下降可归因于生产成本上升。" },
+  { cn: "谈到 / 在……方面", en: "When it comes to ...,", topic: "加分短句",
+    example: "When it comes to learning, motivation is crucial. 谈到学习，动力至关重要。" },
+  { cn: "由此可得出……的结论（≠ jump to 草率下结论）", en: "We can draw the conclusion that ...", topic: "加分短句",
+    example: "From this, we can draw the conclusion that prevention is better than cure. 由此可得出预防胜于治疗的结论。" },
 ];
 
 // ─────────────────────────────────────────────
@@ -972,7 +950,8 @@ export const writingDecks: Deck[] = [
       ...emphasisCards,
       ...conclusionCards,
       ...opinionCards,
-      ...transitionPhraseCards,
+      ...addPhraseCards,
+      ...addSentenceCards,
     ],
   },
   {
