@@ -169,6 +169,21 @@ function getWritingCards(deckId: string): WritingCard[] {
 
 function queueKey(deckId: string) { return `ielts-queue-${deckId}`; }
 function queuePosKey(deckId: string) { return `ielts-queue-pos-${deckId}`; }
+function queueTotalKey(deckId: string) { return `ielts-queue-total-${deckId}`; }
+
+// Return the saved queue only if it was built for the current deck size; otherwise
+// [] so the caller rebuilds. Handles decks that grew/shrank (e.g. listening names
+// added, writing decks trimmed) — the stale queue would otherwise hide new cards.
+function loadValidQueue(deckId: string, total: number): number[] {
+  try {
+    if (Number(store.get(queueTotalKey(deckId))) !== total) return [];
+    const saved = store.get(queueKey(deckId));
+    if (!saved) return [];
+    const q = JSON.parse(saved);
+    if (Array.isArray(q) && q.every((i: number) => typeof i === 'number' && i < total)) return q;
+  } catch {}
+  return [];
+}
 
 /* Icons */
 const SoundIcon = () => (
@@ -198,13 +213,7 @@ export default function App() {
   const totalItems = isWriting ? writingCards.length : getVocabWords(deckId).length;
 
   const [state, setState] = useState<AppState>(() => loadState(deckId));
-  const [queue, setQueue] = useState<number[]>(() => {
-    try {
-      const saved = store.get(queueKey(deckId));
-      if (saved) return JSON.parse(saved);
-    } catch {}
-    return [];
-  });
+  const [queue, setQueue] = useState<number[]>(() => loadValidQueue(deckId, totalItems));
   const [queuePos, setQueuePos] = useState(() => {
     try {
       return Number(store.get(queuePosKey(deckId))) || 0;
@@ -217,7 +226,10 @@ export default function App() {
   const busy = useRef(false);
 
   useEffect(() => { saveState(state, deckId); }, [state, deckId]);
-  useEffect(() => { store.set(queueKey(deckId), JSON.stringify(queue)); }, [queue, deckId]);
+  useEffect(() => {
+    store.set(queueKey(deckId), JSON.stringify(queue));
+    store.set(queueTotalKey(deckId), String(totalItems));
+  }, [queue, deckId, totalItems]);
   useEffect(() => { store.set(queuePosKey(deckId), String(queuePos)); }, [queuePos, deckId]);
   useEffect(() => { store.set('ielts-deck', deckId); }, [deckId]);
 
@@ -244,13 +256,9 @@ export default function App() {
     const newState = loadState(newDeckId);
     setState(newState);
 
-    let q: number[] = [];
+    let q = loadValidQueue(newDeckId, newTotal);
     let pos = 0;
-    try {
-      const saved = store.get(queueKey(newDeckId));
-      if (saved) q = JSON.parse(saved);
-      pos = Number(store.get(queuePosKey(newDeckId))) || 0;
-    } catch {}
+    try { pos = Number(store.get(queuePosKey(newDeckId))) || 0; } catch {}
 
     if (q.length === 0 || pos >= q.length) {
       q = getStudyQueue(newState, newTotal);

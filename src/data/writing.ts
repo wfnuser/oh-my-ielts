@@ -559,52 +559,10 @@ const contrastCards: WritingCard[] = [
     example: "The evidence was limited. Nevertheless, researchers drew tentative conclusions.",
   },
   {
-    cn: "转折：尽管如此（略正式）",
-    en: "Nonetheless,",
-    topic: "转折",
-    example: "Costs were high. Nonetheless, the project was deemed worthwhile.",
-  },
-  {
     cn: "转折：另一方面",
     en: "On the other hand,",
     topic: "转折",
     example: "Urbanisation brings economic benefits. On the other hand, it can strain public services.",
-  },
-  {
-    cn: "转折：然而（简洁）",
-    en: "Yet,",
-    topic: "转折",
-    example: "Technology has advanced rapidly. Yet, many communities lack access to it.",
-  },
-  {
-    cn: "转折：仍然",
-    en: "Still,",
-    topic: "转折",
-    example: "Critics raised valid concerns. Still, the majority voted in favour.",
-  },
-  {
-    cn: "转折：话虽如此",
-    en: "That said,",
-    topic: "转折",
-    example: "The argument has merit. That said, it overlooks several key factors.",
-  },
-  {
-    cn: "转折：尽管刚才所说的……",
-    en: "Having said that,",
-    topic: "转折",
-    example: "Renewable energy is promising. Having said that, infrastructure investment is still inadequate.",
-  },
-  {
-    cn: "转折：即便如此",
-    en: "Even so,",
-    topic: "转折",
-    example: "Unemployment remains high. Even so, consumer confidence has improved.",
-  },
-  {
-    cn: "转折：即便如此（正式）",
-    en: "Be that as it may,",
-    topic: "转折",
-    example: "The risks are real. Be that as it may, the potential rewards justify the effort.",
   },
 ];
 
@@ -622,40 +580,10 @@ const concessionCards: WritingCard[] = [
     example: "Despite significant investment, educational outcomes have not improved markedly.",
   },
   {
-    cn: "让步：不顾，尽管（介词）",
-    en: "In spite of",
-    topic: "让步",
-    example: "In spite of opposition, the government proceeded with the reforms.",
-  },
-  {
-    cn: "让步：固然……（用于承认对方观点）",
-    en: "Granted that",
-    topic: "让步",
-    example: "Granted that technology creates jobs, it also displaces many workers.",
-  },
-  {
     cn: "让步：虽然……确实……",
     en: "While it is true that",
     topic: "让步",
     example: "While it is true that social media connects people, it can also spread misinformation.",
-  },
-  {
-    cn: "让步：诚然",
-    en: "Admittedly,",
-    topic: "让步",
-    example: "Admittedly, there are economic benefits to globalisation.",
-  },
-  {
-    cn: "让步：尽管（正式书面）",
-    en: "Notwithstanding",
-    topic: "让步",
-    example: "Notwithstanding its limitations, the study provides valuable insights.",
-  },
-  {
-    cn: "让步：即便……也……",
-    en: "Even though",
-    topic: "让步",
-    example: "Even though the policy was controversial, it yielded positive results.",
   },
 ];
 
@@ -677,36 +605,6 @@ const additionCards: WritingCard[] = [
     en: "In addition,",
     topic: "递进",
     example: "Stricter laws are needed. In addition, public awareness campaigns should be launched.",
-  },
-  {
-    cn: "递进：更有甚者",
-    en: "What is more,",
-    topic: "递进",
-    example: "The technology is efficient. What is more, it is environmentally friendly.",
-  },
-  {
-    cn: "递进：除此之外（口语化）",
-    en: "Besides,",
-    topic: "递进",
-    example: "The plan is feasible. Besides, it would create thousands of jobs.",
-  },
-  {
-    cn: "递进：此外（中性）",
-    en: "Additionally,",
-    topic: "递进",
-    example: "The city improved public transport. Additionally, cycling lanes were introduced.",
-  },
-  {
-    cn: "递进：在此之上",
-    en: "On top of that,",
-    topic: "递进",
-    example: "Working hours increased. On top of that, wages remained stagnant.",
-  },
-  {
-    cn: "递进：不仅……而且……",
-    en: "Not only ... but also",
-    topic: "递进",
-    example: "The reform not only reduced costs but also improved service quality.",
   },
 ];
 
@@ -730,46 +628,10 @@ const causeEffectCards: WritingCard[] = [
     example: "Carbon emissions have risen sharply. Therefore, urgent action is required.",
   },
   {
-    cn: "因果：因而（简洁）",
-    en: "Thus,",
-    topic: "因果",
-    example: "Resources are limited. Thus, priorities must be established carefully.",
-  },
-  {
-    cn: "因果：由此（最正式）",
-    en: "Hence,",
-    topic: "因果",
-    example: "The data was unreliable. Hence, the conclusions remain open to question.",
-  },
-  {
-    cn: "因果：这导致了……",
-    en: "This leads to",
-    topic: "因果",
-    example: "Poor nutrition in childhood leads to long-term health complications.",
-  },
-  {
-    cn: "因果：由于（后接名词）",
-    en: "Owing to",
-    topic: "因果",
-    example: "Owing to rapid urbanisation, housing shortages have become severe.",
-  },
-  {
     cn: "因果：由于（后接名词）",
     en: "Due to",
     topic: "因果",
     example: "Due to budget cuts, many social programmes were scaled back.",
-  },
-  {
-    cn: "因果：由于（后接名词/动名词）",
-    en: "On account of",
-    topic: "因果",
-    example: "On account of rising costs, many small businesses have struggled.",
-  },
-  {
-    cn: "因果：因为这个原因",
-    en: "For this reason,",
-    topic: "因果",
-    example: "Pollution levels are dangerously high. For this reason, immediate measures are essential.",
   },
 ];
 
@@ -792,36 +654,6 @@ const exemplificationCards: WritingCard[] = [
     topic: "举例",
     example: "A case in point is Singapore, which has successfully integrated technology into its education system.",
   },
-  {
-    cn: "举例：这由……所体现",
-    en: "This is exemplified by",
-    topic: "举例",
-    example: "The trend is exemplified by the rise of remote working during the pandemic.",
-  },
-  {
-    cn: "举例：为了说明这一点",
-    en: "To illustrate,",
-    topic: "举例",
-    example: "To illustrate, research in Finland shows that play-based learning improves outcomes.",
-  },
-  {
-    cn: "举例：如……（列举）",
-    en: "Such as",
-    topic: "举例",
-    example: "Several factors, such as poverty and lack of education, contribute to crime.",
-  },
-  {
-    cn: "举例：即，也就是说",
-    en: "Namely,",
-    topic: "举例",
-    example: "Two key issues must be addressed, namely, funding and accountability.",
-  },
-  {
-    cn: "举例：尤其是，特别是",
-    en: "In particular,",
-    topic: "举例",
-    example: "Vulnerable groups, in particular elderly people, are most at risk.",
-  },
 ];
 
 const comparisonContrastCards: WritingCard[] = [
@@ -838,40 +670,10 @@ const comparisonContrastCards: WritingCard[] = [
     example: "Higher taxes can reduce spending. Conversely, tax cuts can stimulate economic activity.",
   },
   {
-    cn: "对比：而（连接两个并列句）",
-    en: "While",
-    topic: "对比",
-    example: "While some argue for stricter laws, others favour education-based approaches.",
-  },
-  {
     cn: "对比：然而，尽管（连接并列从句）",
     en: "Whereas",
     topic: "对比",
     example: "Western countries prioritise individual rights, whereas many Asian societies emphasise collective responsibility.",
-  },
-  {
-    cn: "对比：恰恰相反",
-    en: "On the contrary,",
-    topic: "对比",
-    example: "This is not a minor issue. On the contrary, it represents one of the greatest challenges of our time.",
-  },
-  {
-    cn: "对比：不像……",
-    en: "Unlike",
-    topic: "对比",
-    example: "Unlike traditional media, social media allows for immediate interaction.",
-  },
-  {
-    cn: "对比：与……相比",
-    en: "Compared to",
-    topic: "对比",
-    example: "Compared to previous generations, young people today face greater financial uncertainty.",
-  },
-  {
-    cn: "对比：与此对照",
-    en: "By contrast,",
-    topic: "对比",
-    example: "Men reported higher levels of job satisfaction. By contrast, women cited greater work-related stress.",
   },
 ];
 
@@ -889,28 +691,10 @@ const conditionCards: WritingCard[] = [
     example: "As long as emissions are reduced, the targets remain achievable.",
   },
   {
-    cn: "条件：在……条件下",
-    en: "On condition that",
-    topic: "条件",
-    example: "The loan was approved on condition that the company restructured its operations.",
-  },
-  {
     cn: "条件：除非",
     en: "Unless",
     topic: "条件",
     example: "Progress is unlikely unless governments cooperate at the international level.",
-  },
-  {
-    cn: "条件：万一，如果发生……",
-    en: "In the event that",
-    topic: "条件",
-    example: "In the event that the scheme fails, alternative measures should be prepared.",
-  },
-  {
-    cn: "条件：假设……",
-    en: "Assuming that",
-    topic: "条件",
-    example: "Assuming that investment increases, economic recovery could be swift.",
   },
 ];
 
@@ -928,40 +712,10 @@ const emphasisCards: WritingCard[] = [
     example: "In fact, studies consistently show that early intervention is most effective.",
   },
   {
-    cn: "强调：事实上（正式）",
-    en: "As a matter of fact,",
-    topic: "强调",
-    example: "As a matter of fact, the unemployment rate has not declined at all.",
-  },
-  {
-    cn: "强调：特别地，尤其是",
-    en: "Particularly,",
-    topic: "强调",
-    example: "Access to education is important, particularly for girls in developing nations.",
-  },
-  {
-    cn: "强调：尤其是",
-    en: "Especially,",
-    topic: "强调",
-    example: "Mental health services are underfunded, especially in rural areas.",
-  },
-  {
     cn: "强调：最重要的是",
     en: "Above all,",
     topic: "强调",
     example: "Above all, we must ensure that no child is denied access to quality education.",
-  },
-  {
-    cn: "强调：最重要的是（正式）",
-    en: "Most importantly,",
-    topic: "强调",
-    example: "Most importantly, the policy must address root causes, not just symptoms.",
-  },
-  {
-    cn: "强调：值得注意的是",
-    en: "It is worth noting that",
-    topic: "强调",
-    example: "It is worth noting that the data spans a period of significant economic turbulence.",
   },
 ];
 
@@ -977,36 +731,6 @@ const conclusionCards: WritingCard[] = [
     en: "To sum up,",
     topic: "总结",
     example: "To sum up, the benefits of the policy outweigh its potential drawbacks.",
-  },
-  {
-    cn: "总结：综合来看，权衡之下",
-    en: "On balance,",
-    topic: "总结",
-    example: "On balance, I believe that the advantages of remote work outweigh the disadvantages.",
-  },
-  {
-    cn: "总结：综合考虑所有因素",
-    en: "All things considered,",
-    topic: "总结",
-    example: "All things considered, investment in education remains the most effective long-term strategy.",
-  },
-  {
-    cn: "总结：简而言之",
-    en: "In summary,",
-    topic: "总结",
-    example: "In summary, immediate and coordinated global action is the only viable solution.",
-  },
-  {
-    cn: "总结：考虑到一切因素",
-    en: "Taking everything into account,",
-    topic: "总结",
-    example: "Taking everything into account, the evidence strongly supports stricter environmental regulation.",
-  },
-  {
-    cn: "总结：综上所述，得出结论",
-    en: "To conclude,",
-    topic: "总结",
-    example: "To conclude, governments must prioritise public health spending to prevent future crises.",
   },
   {
     cn: "总结：总体而言",
@@ -1035,23 +759,69 @@ const opinionCards: WritingCard[] = [
     topic: "观点表达",
     example: "I would argue that the benefits of stricter regulations far outweigh the costs.",
   },
+];
+
+// 承上启下的万能句子成分（不是连接词，但同样用于衔接论点、丰富表达）
+const transitionPhraseCards: WritingCard[] = [
   {
-    cn: "观点：在我看来",
-    en: "It seems to me that",
-    topic: "观点表达",
-    example: "It seems to me that the root cause of the problem is economic inequality.",
+    cn: "承上启下：在……中起关键作用",
+    en: "plays a crucial role in",
+    topic: "承上启下",
+    example: "Education plays a crucial role in shaping a nation's future. 教育在塑造一个国家的未来中起着关键作用。",
   },
   {
-    cn: "观点：我确信……",
-    en: "I am convinced that",
-    topic: "观点表达",
-    example: "I am convinced that collaboration between the public and private sectors is essential.",
+    cn: "承上启下：对……有深远影响",
+    en: "have a profound impact on",
+    topic: "承上启下",
+    example: "Technology has had a profound impact on the way we communicate. 科技对我们的沟通方式产生了深远影响。",
   },
   {
-    cn: "观点：我倾向于认为……",
-    en: "I tend to believe that",
-    topic: "观点表达",
-    example: "I tend to believe that prevention is more effective than punishment in reducing crime.",
+    cn: "承上启下：不可否认……",
+    en: "There is no denying that",
+    topic: "承上启下",
+    example: "There is no denying that air pollution has worsened in recent years. 不可否认，近年来空气污染日益严重。",
+  },
+  {
+    cn: "承上启下：这可归因于……",
+    en: "This can be attributed to",
+    topic: "承上启下",
+    example: "The sharp decline can be attributed to rising production costs. 这一急剧下降可归因于生产成本上升。",
+  },
+  {
+    cn: "承上启下：把……纳入考虑",
+    en: "take ... into account",
+    topic: "承上启下",
+    example: "Policymakers must take environmental costs into account. 决策者必须把环境成本纳入考虑。",
+  },
+  {
+    cn: "承上启下：谈到……/在……方面",
+    en: "When it comes to ...,",
+    topic: "承上启下",
+    example: "When it comes to health, prevention is better than cure. 谈到健康，预防胜于治疗。",
+  },
+  {
+    cn: "承上启下：由此得出……的结论（≠ jump to，那是草率下结论）",
+    en: "draw the conclusion that",
+    topic: "承上启下",
+    example: "From these figures, we can draw the conclusion that demand is rising. 从这些数据，我们可以得出需求正在上升的结论。",
+  },
+  {
+    cn: "承上启下：引发/导致……",
+    en: "give rise to",
+    topic: "承上启下",
+    example: "Rapid urbanisation has given rise to severe housing shortages. 快速城市化引发了严重的住房短缺。",
+  },
+  {
+    cn: "承上启下：不言而喻……",
+    en: "It goes without saying that",
+    topic: "承上启下",
+    example: "It goes without saying that health is more valuable than wealth. 不言而喻，健康比财富更宝贵。",
+  },
+  {
+    cn: "承上启下：值得一提的是……",
+    en: "It is worth mentioning that",
+    topic: "承上启下",
+    example: "It is worth mentioning that the data covers only urban areas. 值得一提的是，该数据仅涵盖城市地区。",
   },
 ];
 
@@ -1202,6 +972,7 @@ export const writingDecks: Deck[] = [
       ...emphasisCards,
       ...conclusionCards,
       ...opinionCards,
+      ...transitionPhraseCards,
     ],
   },
   {

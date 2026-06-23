@@ -266,10 +266,18 @@ export function getStudyQueue(state: AppState, totalWords: number, newPerSession
   const queue: number[] = [];
   const dueReviews: number[] = [];
 
+  const todayStr = getToday();
   for (const [idxStr, card] of Object.entries(state.cards)) {
     const idx = Number(idxStr);
     if (idx >= totalWords) continue;
     if (card.level >= 4) continue;
+    // A card already answered correctly today (level >= 1) should not repeat the
+    // same day — only re-show it on a later day. Cards still at level 0 (marked
+    // "没会") keep re-appearing so you can drill them.
+    if (card.level >= 1 && card.lastReview &&
+        new Date(card.lastReview).toISOString().slice(0, 10) === todayStr) {
+      continue;
+    }
     if (card.nextReview <= now) {
       dueReviews.push(idx);
     }
