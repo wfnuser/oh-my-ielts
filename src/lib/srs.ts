@@ -72,7 +72,9 @@ export function loadState(deckId?: string): AppState {
   try {
     const raw = store.get(storageKey(deckId));
     if (raw) return JSON.parse(raw);
-  } catch {}
+  } catch (err) {
+    console.warn('[srs] Failed to load saved state', err);
+  }
   return { cards: {}, sessions: [], currentSession: null, lastAction: null, version: 1 };
 }
 

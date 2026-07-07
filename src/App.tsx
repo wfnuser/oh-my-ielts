@@ -181,8 +181,22 @@ function loadValidQueue(deckId: string, total: number): number[] {
     if (!saved) return [];
     const q = JSON.parse(saved);
     if (Array.isArray(q) && q.every((i: number) => typeof i === 'number' && i < total)) return q;
-  } catch {}
+  } catch (err) {
+    console.warn('[queue] Failed to load saved queue', err);
+  }
   return [];
+}
+
+function loadInitialQueueState(deckId: string, total: number, state: AppState): { queue: number[]; pos: number } {
+  const savedQueue = loadValidQueue(deckId, total);
+  const queue = savedQueue.length > 0 ? savedQueue : getStudyQueue(state, total);
+  let pos = 0;
+  try {
+    pos = Number(store.get(queuePosKey(deckId))) || 0;
+  } catch (err) {
+    console.warn('[queue] Failed to load saved queue position', err);
+  }
+  return { queue, pos: pos < queue.length ? pos : 0 };
 }
 
 /* Icons */
@@ -213,12 +227,9 @@ export default function App() {
   const totalItems = isWriting ? writingCards.length : getVocabWords(deckId).length;
 
   const [state, setState] = useState<AppState>(() => loadState(deckId));
-  const [queue, setQueue] = useState<number[]>(() => loadValidQueue(deckId, totalItems));
-  const [queuePos, setQueuePos] = useState(() => {
-    try {
-      return Number(store.get(queuePosKey(deckId))) || 0;
-    } catch { return 0; }
-  });
+  const [initialQueueState] = useState(() => loadInitialQueueState(deckId, totalItems, state));
+  const [queue, setQueue] = useState<number[]>(initialQueueState.queue);
+  const [queuePos, setQueuePos] = useState(initialQueueState.pos);
   const [flipped, setFlipped] = useState(false);
   const [view, setView] = useState<View>('study');
   const [leaving, setLeaving] = useState<string | null>(null);
@@ -232,16 +243,6 @@ export default function App() {
   }, [queue, deckId, totalItems]);
   useEffect(() => { store.set(queuePosKey(deckId), String(queuePos)); }, [queuePos, deckId]);
   useEffect(() => { store.set('ielts-deck', deckId); }, [deckId]);
-
-  useEffect(() => {
-    if (queue.length === 0 || queuePos >= queue.length) {
-      const q = getStudyQueue(state, totalItems);
-      setQueue(q);
-      setQueuePos(0);
-      setFlipped(false);
-    }
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, []);
 
   const switchDeck = useCallback((newDeckId: string) => {
     if (newDeckId === deckId) return;
@@ -258,7 +259,11 @@ export default function App() {
 
     let q = loadValidQueue(newDeckId, newTotal);
     let pos = 0;
-    try { pos = Number(store.get(queuePosKey(newDeckId))) || 0; } catch {}
+    try {
+      pos = Number(store.get(queuePosKey(newDeckId))) || 0;
+    } catch (err) {
+      console.warn('[queue] Failed to load saved queue position', err);
+    }
 
     if (q.length === 0 || pos >= q.length) {
       q = getStudyQueue(newState, newTotal);
